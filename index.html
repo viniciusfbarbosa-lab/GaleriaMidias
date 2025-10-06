@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Mídia (Foto e Vídeo)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 class="texto-centralizado">Galeria de Mídia</h1>
+    <div class="container">
+        <div class="content ferramentas">
+            <h2 class="texto-centralizado">Ferramentas</h2>
+            <div>
+                <label for="modo">Modo</label>
+                <select name="modo" id="modo">
+                    <option value="" disabled selected>Selecione...</option>
+                    <option value="foto">Foto</option>
+                    <option value="video">Vídeo</option>
+                </select>
+            </div>
+            <div class="controles-audio">
+                <input type="checkbox" id="audio">
+                <label for="audio">Incluir Áudio</label>
+            </div>
+            <div class="controles-efeitos">
+                <label for="efeitos">Efeitos</label>
+                <button id="normal">Normal</button>
+                <button id="aplicarFiltro">Preto e Branco</button> <button id="espelho">Espelho</button>
+            </div>
+        </div>
+
+        <div class="content camera-area">
+            <h2>Pré-Visualização</h2>
+            <p id="feedback">Câmera desligada</p>
+            <div id="camera-feed">
+                <video id="webcam" class="media-feed" autoplay></video>
+                <canvas id="foto-canvas" class="media-feed" style="display:none;"></canvas>
+            </div>
+
+            <div class="controles-camera">
+                <button id="ligar">Ligar Câmera</button>
+                <button id="desligar">Desligar Câmera</button>
+                <button id="tirar-foto">Tirar Foto</button>
+
+                <div class="controles-video" style="display:none;">
+                    <button id="gravar">Gravar</button>
+                    <button id="pausar">Pausar</button>
+                    <button id="parar">Parar</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="content resultado-area">
+            <h2 class="texto-centralizado">Resultado</h2>
+            <div class="resultado" id="resultado-midia">
+                <video id="videogravado" controls style="display:none;"></video>
+                <img id="imagemgravada" style="display:none;">
+            </div>
+            <button id="download">Download</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Galeria de Mídia. Desenvolvido por João Pedro Dala Dea Mello e Vinícius Feliciano Barbosa</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
